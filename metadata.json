@@ -1,0 +1,7 @@
+{
+  "name": "CERDAS VOICE",
+  "description": "A professional-grade, unlimited text-to-speech application using Gemini 2.5 Flash technology. Features multiple high-quality voices and direct WAV download capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
